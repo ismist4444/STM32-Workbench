@@ -1,0 +1,9 @@
+# target-build v1
+debug=false
+defines=
+includes=FreeRTOS/include;FreeRTOS/portable/GCC/ARM_CM3
+exclude=
+output=
+sources=FreeRTOS;FreeRTOS/portable/GCC/ARM_CM3;FreeRTOS/portable/MemMang
+device=STM32F103C8T6
+probe=ST-Link
