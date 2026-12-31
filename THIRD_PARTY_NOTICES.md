@@ -1,6 +1,6 @@
 # Licensing and component origins
 
-The original desktop application and its build scripts are licensed under GPL-3.0-or-later. See LICENSE. The original firmware examples, GNU ld script and starter code are MIT-licensed under templates/WORKBENCH-MIT.txt. Preserve third-party notices with any copies. The simulator worker is distributed separately under GPL-2.0 as described in simulation/NOTICE.md. These project licenses do not relicense third-party works or trademarks.
+The original desktop application and its build scripts from this revision forward are offered under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). See the [frozen 1.0 text](https://github.com/LeXwDeX/MIT-NO-CLAUDE/blob/8dea197056e82416279401cd7223d6ff8ad0f198/versions/MITNC-1.0/LICENSE). Previously published copies, including tag v1.0.0, retain their original grants (GPL-3.0-or-later for the application and build scripts). The original firmware examples, GNU ld script and starter code are MIT-licensed under templates/WORKBENCH-MIT.txt. Preserve third-party notices with any copies. The simulator worker is distributed separately under GPL-2.0 as described in simulation/NOTICE.md. These project licenses do not relicense third-party works or trademarks.
 
 | Component | Terms and source |
 | --- | --- |

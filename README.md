@@ -52,6 +52,8 @@
 
 ## 开发与许可
 
-本项目使用 Rust、egui、Arm GCC、OpenOCD、GDB、Python 和 Unicorn。开发中使用 Codex 和 WorkBuddy 辅助实现、审查与回归测试。详见[版本记录](CHANGELOG.md)、[GPL-3.0-or-later](LICENSE) 和[第三方声明](THIRD_PARTY_NOTICES.md)。原创示例与模板代码采用 MIT，仿真子进程和所附第三方组件分别遵循其许可。
+本项目使用 Rust、egui、Arm GCC、OpenOCD、GDB、Python 和 Unicorn。开发中使用 Codex 和 WorkBuddy 辅助实现、审查与回归测试。详见[版本记录](CHANGELOG.md)、[MIT + NO CLAUDE 1.0](LICENSE) 和[第三方声明](THIRD_PARTY_NOTICES.md)。原创示例与模板代码采用 MIT，仿真子进程和所附第三方组件分别遵循其许可。
+
+当前主分支的原创桌面应用与构建脚本采用 [MITNC-1.0](LICENSE)，属于源码可用许可，包含针对 Anthropic 的排除条款。此前发布的 [v1.0.0](https://github.com/ismist4444/STM32-Workbench/tree/v1.0.0) 继续适用其随附的 GPL-3.0-or-later 等原许可。
 
 独立教学项目，与 STMicroelectronics 无隶属或官方合作关系。STM32 及相关商标归各自权利人所有。

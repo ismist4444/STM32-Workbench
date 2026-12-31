@@ -13,4 +13,6 @@ A Chinese-language desktop IDE for four STM32F103 targets (C8T6, CBT6, RCT6, ZET
 
 Build with Rust stable for x86_64-pc-windows-gnu, MinGW-w64 and windres via scripts/Build.ps1. The optional -Runtime parameter accepts the extracted simulation folder of the matching Windows release. Run Setup-Tools.cmd in out/ before launching.
 
+The original desktop app and build scripts on main use the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), a source-available license with exclusions for Anthropic. [v1.0.0](https://github.com/ismist4444/STM32-Workbench/tree/v1.0.0) remains available under its original terms, including GPL-3.0-or-later for the desktop app. Example firmware, simulation and third-party terms are unchanged.
+
 Independent project, unaffiliated with STMicroelectronics. Development assisted by Codex and WorkBuddy. See [license](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
